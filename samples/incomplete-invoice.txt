@@ -1,0 +1,10 @@
+Supplier: East River Logistics
+Invoice Number:
+Invoice Date: 2026-04-07
+Due Date:
+Currency: USD
+Line Item 1: Customs clearance fee | qty 1 | unit price 420.00 | total 420.00
+VAT Amount:
+Total: 580.00
+Notes: Scan quality is poor and the supplier stamp is partially missing.
+

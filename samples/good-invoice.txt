@@ -1,0 +1,13 @@
+Supplier: Northwind Industrial Supplies
+Supplier VAT: RO12345678
+Invoice Number: INV-2026-0045
+Invoice Date: 2026-04-10
+Due Date: 2026-05-10
+Currency: EUR
+Line Item 1: Steel brackets | qty 10 | unit price 12.50 | total 125.00
+Line Item 2: Fastener kit | qty 5 | unit price 18.00 | total 90.00
+Subtotal: 215.00
+VAT Amount: 40.85
+Total: 255.85
+Notes: Payment via bank transfer within 30 days.
+
